@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Muhammad Zain Attiq - a **CKAD-Certified Agentic AI Engineer & Full Stack Cloud Developer** 
+# 👋 Hi, I’m Muhammad Zain Attiq - an **AWS & CKAD-Certified Agentic AI Engineer & Full Stack Cloud Developer** 
 
 🚀 Passionate about building **scalable, cloud-native Agentic AI systems** — from intelligent chatbots and copilots to enterprise-grade workflow automations.  
 🌩️ Designing AI solutions at the intersection of **Agentic AI + Cloud + Full Stack** using modern frameworks and best cloud-first practices.  
@@ -11,13 +11,15 @@
 
 ## 🧠 About Me  
 
-Over the past few years, I’ve engineered **50+ Agentic AI applications**, ranging from **autonomous AI agents and copilots** to **RAG-powered systems and workflow automations**.  
+Over the past few years, I’ve engineered **100+ Agentic AI applications**, ranging from **autonomous AI agents and copilots** to **RAG-powered systems and workflow automations**.  
 I specialize in connecting **Large Language Models (LLMs)** with **Cloud, APIs, and Databases** to create **production-ready AI ecosystems**.  
 
 I’m deeply focused on:
 - 🤖 Building **Agentic Systems** using **LangChain**, **LangGraph**, **CrewAI**, and **OpenAI Agents SDK**  
+- 🔌 Connecting agents to real tools and data with **MCP (Model Context Protocol)**  
 - ☁️ Developing **Cloud-Native AI Backends** with **FastAPI**, **Flask**, and **Node.js**  
-- 🧩 Architecting scalable infrastructures with **Docker**, **Kubernetes**, and **AWS**  
+- 📱 Building web and mobile apps with **Next.js** and **React Native (Expo)**  
+- 🧩 Architecting scalable infrastructures with **Docker**, **Kubernetes**, and **AWS** (ECS, ECR, Lambda, RDS)  
 - 🧠 Applying **RAG**, **Vector Databases**, and **Graph Databases** for knowledge-based reasoning  
 
 ---
@@ -34,6 +36,7 @@ I’m deeply focused on:
 ![LangGraph](https://img.shields.io/badge/LangGraph-1565C0?style=for-the-badge)
 ![CrewAI](https://img.shields.io/badge/CrewAI-FFB300?style=for-the-badge)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-4B0082?style=for-the-badge)
 ![Vector%20Databases](https://img.shields.io/badge/Vector%20DBs-3B82F6?style=for-the-badge)
 ![Graph%20Databases](https://img.shields.io/badge/Graph%20DBs-008CC1?style=for-the-badge)
@@ -41,6 +44,11 @@ I’m deeply focused on:
 ![n8n](https://img.shields.io/badge/n8n-FF6F61?style=for-the-badge)
 ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge)
 ![Make.com](https://img.shields.io/badge/Make.com-1E88E5?style=for-the-badge)
+
+### 🎨 **Frontend & Mobile Development**
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
 ### 🧩 **Backend Development**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -85,19 +93,30 @@ I’m deeply focused on:
 
 ## 🎓 Education & Certifications  
 
+🎯 **AWS Certified Solutions Architect – Associate** – Amazon Web Services  
+🎯 **Certified Kubernetes Application Developer (CKAD)** – The Linux Foundation  
+🎯 **Neo4j Certified Professional** – Neo4j Academy  
+🎯 **Claude Code in Action, Agent Skills & Subagents** – Anthropic  
+🎯 **Introduction to Model Context Protocol** – Anthropic  
+🎯 **Deep Research with LangGraph** – LangChain Academy  
 🎯 **Cloud Applied Agentic AI Engineering** – PIAIC  
 🎯 **Bachelor’s in Computer Science** – Virtual University of Pakistan  
 🎯 **Advanced AI** – XevenSkills  
 🎯 **Custom AI Assistant Development** – Vanderbilt University  
-🎯 **Certified Kubernetes Application Developer (CKAD)** – The Linux Foundation  
-🎯 **Neo4j Certified Professional** – Neo4j Academy  
 
 ---
 
 ## 🌟 Featured Projects  
 
+🔹 **[DuoRead](https://duoread.app)** – AI Reading Assistant for PDFs, on Web & Android  
+🔹 **[AgentLab](https://zainattiq.com/agentlab)** – Hands-On Playground for Learning Agentic AI  
+🔹 **[LLMetric](https://www.llmetric.ai/)** – Brand Visibility Analytics Across LLM Answers  
+🔹 **[NestZone](https://nestzone.es/)** – Real Estate Platform with Agentic AI Workflows  
+🔹 **[Zque3D](https://www.zque3d.space/)** – 3D & WebAR Product Visualization  
+🔹 **[TechCadets](https://techcadets.pk)** – Online Coding School Platform with an AI Front-Desk Assistant  
+🔹 **Doorstep** – Hybrid On-Device & Cloud AI Android App  
+🔹 **[ExaminieAI](https://examinie.online)** – AI-Based Exam Generation & Grading System  
 🔹 **QuickRabita** – Multi-Agent Emergency SOS System  
-🔹 **ExaminieAI** – AI-Based Exam Generation & Grading System  
 🔹 **ClimeAI** – AI-Powered Weather Intelligence Platform  
 🔹 **HeadlineAI** – Agentic AI In News & Research  
 🔹 **PersonaAgent** – Multi-Agent Conversational Copilot  
@@ -112,10 +131,12 @@ I’m deeply focused on:
 💼 **LinkedIn:** [linkedin.com/in/muhammadzainattiq](https://linkedin.com/in/muhammadzainattiq)  
 💻 **GitHub:** [github.com/Muhammadzainattiq](https://github.com/Muhammadzainattiq)  
 🎥 **YouTube:** [youtube.com/@MuhammadZainAttiq](https://www.youtube.com/@MuhammadZainAttiq)  
+✍️ **Medium:** [medium.com/@zainatteeq](https://medium.com/@zainatteeq)  
 🐦 **X (Twitter):** [x.com/MZainAttiq](https://x.com/MZainAttiq)  
 🧠 **LeetCode:** [leetcode.com/u/Muhammadzainattiq](https://leetcode.com/u/Muhammadzainattiq/)  
 🤗 **Hugging Face:** [huggingface.co/zainattiq](https://huggingface.co/zainattiq)  
 💡 **HackerRank:** [hackerrank.com/profile/zainatteeq](https://www.hackerrank.com/profile/zainatteeq)  
+☁️ **AWS Certified:** [credly.com/badges/1f10189b-6a02-47d1-9c9f-67288d38457a/public_url](https://www.credly.com/badges/1f10189b-6a02-47d1-9c9f-67288d38457a/public_url)  
 📜 **CKAD Certified:** [credly.com/badges/edb198f5-1681-4215-a292-8342807f3dcf/public_url](https://www.credly.com/badges/edb198f5-1681-4215-a292-8342807f3dcf/public_url)  
 🔗 **Neo4j Certified:** [graphacademy.neo4j.com/u/98e895a5-bdff-44da-84f3-9114774f98d4](https://graphacademy.neo4j.com/u/98e895a5-bdff-44da-84f3-9114774f98d4/)  
 📈 **Kaggle:** [kaggle.com/zainattiq](https://www.kaggle.com/zainattiq)  
